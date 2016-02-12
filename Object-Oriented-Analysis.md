@@ -1,3 +1,3 @@
-![System Interaction Diagram](http://pasteboard.co/1vkNPEiT.png)
+![System Interaction Diagram](http://i63.tinypic.com/jkvk7t.png)
 
 Source: "Kaleidoscope: A Cloud-Based Platform for Real-Time Video-based Interaction" Masters Thesis by Hu Zhang
