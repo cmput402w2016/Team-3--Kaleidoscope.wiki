@@ -2,7 +2,7 @@ Stream: video stream that comes from a client's smartphone's camera and goes to 
 
 Radius: an specific amount of kilometres set by the user in which he will receive notifications of streams happening within that distance.
 
-Event:
+Event: comment/annotation made by the user during a stream to specify what is happening during the stream. For example, it could be "Traffic Jam" or "Collision". This events are then sent to the database to be processed later.
 
 HDFS: Hadoop-Distributed File System.
 
