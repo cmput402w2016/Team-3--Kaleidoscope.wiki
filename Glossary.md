@@ -4,7 +4,7 @@ Radius: an specific amount of kilometres set by the user in which he will receiv
 
 Event: comment/annotation made by the user during a stream to specify what is happening during the stream. For example, it could be "Traffic Jam" or "Collision". This events are then sent to the database to be processed later.
 
-HDFS: Hadoop-Distributed File System.
+HDFS: Hadoop-Distributed File System. Provides scalable and reliable data storage in cluster of servers.
 
 XMPP: stands for Extensible Messaging and Presence Protocol. Enables close to real-time exchange of data using a message-oriented middleware.
 
