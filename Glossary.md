@@ -8,7 +8,7 @@ Event -
 
 HDFS - 
 
-XMPP - 
+XMPP: stands for Extensible Messaging and Presence Protocol. Enables close to real-time exchange of data using a message-oriented middleware.
 
 OpenFire - 
 
