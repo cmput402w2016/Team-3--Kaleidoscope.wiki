@@ -1,7 +1,9 @@
 Welcome to the Team-3--Kaleidoscope wiki
 
 [User Stories](https://github.com/cmput402w2016/Team-3--Kaleidoscope/wiki/User-Stories)
+
 [Object Oriented Analysis](https://github.com/cmput402w2016/Team-3--Kaleidoscope/wiki/Object-Oriented-Analysis)
+
 [Glossary](https://github.com/cmput402w2016/Team-3--Kaleidoscope/wiki/Glossary)
 
 
