@@ -1,9 +1,9 @@
 As a user I want to be able to stream a video.   
 As a user I want to be able to stream a video to certain people.   
-As a user I should receive a notification if a event is happening nearby (have a radius).      
+As a user I should receive a notification if an event is happening nearby (have a radius).      
 As a user I want to be able to define the radius of interest.     
 As a user I want to be able to draw the point of interest on the video.    
 As a user I want to join a streaming session/sessions in my area of interest.   
 As a user I want to be able to chat with people watching the same stream.    
-As a admin I want to store a streaming session from users.    
-As a admin I want to store the video in the HDFS instead of the local file system.    
+As an admin I want to store a streaming session from users.    
+As an admin I want to store the video in the HDFS instead of the local file system.    
