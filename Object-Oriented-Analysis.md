@@ -2,4 +2,4 @@
 
 Source: "Kaleidoscope: A Cloud-Based Platform for Real-Time Video-based Interaction" Masters Thesis by Hu Zhang
 
-![OOA](http://tinypic.com/r/dvsn77/9)
+![OOA](http://i68.tinypic.com/dvsn77.jpg)
