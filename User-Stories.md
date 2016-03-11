@@ -53,6 +53,6 @@
 
 * Actors: Developer, User
 * Goal: Store the stream from User's on HDFS
-* Trigger: User starts a stream
-* Precondition: User is at an event and starts streaming
+* Trigger: User has finished a stream
+* Precondition: User is at an event and has finished streaming.
 * Postcondition: Stream is sent to HDFS for storage
