@@ -4,4 +4,4 @@ Source: "Kaleidoscope: A Cloud-Based Platform for Real-Time Video-based Interact
 
 ![OOA](http://i68.tinypic.com/2ryq9zt.jpg)
 
-![UML]([IMG]http://i67.tinypic.com/6pq13d.png[/IMG])
+![UML](http://i67.tinypic.com/6pq13d.png)
