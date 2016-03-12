@@ -26,4 +26,4 @@ Welcome to the Team-3--Kaleidoscope wiki
 
 [Release Planning](https://github.com/cmput402w2016/Team-3--Kaleidoscope/wiki/Release-Planning)
 
-[Kiuwan Analysis](https://github.com/cmput402w2016/Team-3--Kaleidoscope/wiki/Kiuwan-Analysis)
+[Kiuwan Analysis & Improvement Plan](https://github.com/cmput402w2016/Team-3--Kaleidoscope/wiki/Kiuwan-Analysis-&-Improvement-Plan)
