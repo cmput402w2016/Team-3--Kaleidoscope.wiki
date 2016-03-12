@@ -2,7 +2,8 @@ MockUps for the UI:
 
 <img src="https://raw.githubusercontent.com/cmput402w2016/Team-3--Kaleidoscope/master/ui_images/login_page.png" height="500px"/>
 <img src="https://raw.githubusercontent.com/cmput402w2016/Team-3--Kaleidoscope/master/ui_images/login_page_filled.png" height="500px"/>
-<img src="https://raw.githubusercontent.com/cmput402w2016/Team-3--Kaleidoscope/master/ui_images/settings.png" height="500px"/>
+<img src="https://raw.githubusercontent.com/cmput402w2016/Team-3--Kaleidoscope/master/ui_images/settings_with_radius.png" height="500px"/>
+<img src="https://raw.githubusercontent.com/cmput402w2016/Team-3--Kaleidoscope/master/ui_images/radius_change.png" height="500px"/>
 <img src="https://raw.githubusercontent.com/cmput402w2016/Team-3--Kaleidoscope/master/ui_images/start_streaming.png" height="500px"/>
 <img src="https://raw.githubusercontent.com/cmput402w2016/Team-3--Kaleidoscope/master/ui_images/streaming.png" height="500px"/>
 <img src="https://raw.githubusercontent.com/cmput402w2016/Team-3--Kaleidoscope/master/ui_images/tag_annotation.png" height="500px"/>
