@@ -33,13 +33,21 @@
 * Precondition: User is on home screen and selects the settings button
 * Postcondition: Changes the location radius for User
 
-### Use Case 4
+### Use Case 4a
 
 * Actors: User
 * Goal: Add an event/description of the stream
 * Trigger: User touches the screen of the app after the User's stream has started
 * Precondition: User has started a stream and touched the screen of the app
 * Postcondition: Dialog box appears where the User can enter description for the stream
+
+### Use Case 4b
+
+* Actors: User
+* Goal: Add an event/description without a stream
+* Trigger: User touches the screen of the app
+* Precondition: User touched the screen of the app to send an incident event
+* Postcondition: Dialog box appears where the User can enter description for the incident
 
 ### Use Case 5
 
