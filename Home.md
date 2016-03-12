@@ -25,3 +25,5 @@ Welcome to the Team-3--Kaleidoscope wiki
 [User Interface MockUps](https://github.com/cmput402w2016/Team-3--Kaleidoscope/wiki/User-Interface-MockUps)
 
 [Release Planning](https://github.com/cmput402w2016/Team-3--Kaleidoscope/wiki/Release-Planning)
+
+[Kiuwan Analysis](https://github.com/cmput402w2016/Team-3--Kaleidoscope/wiki/Kiuwan-Analysis)
