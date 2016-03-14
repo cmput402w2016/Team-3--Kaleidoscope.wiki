@@ -1,5 +1,7 @@
 Welcome to the Team-3--Kaleidoscope wiki
 
+The updated codebase is at https://github.com/cmput402w2016/Team-3--Kaleidoscope/tree/asmack_upgrade
+
 ### Sprint 1
 
 [User Stories](https://github.com/cmput402w2016/Team-3--Kaleidoscope/wiki/User-Stories)
