@@ -29,3 +29,12 @@ The updated codebase is at https://github.com/cmput402w2016/Team-3--Kaleidoscope
 [Release Planning](https://github.com/cmput402w2016/Team-3--Kaleidoscope/wiki/Release-Planning)
 
 [Kiuwan Analysis & Improvement Plan](https://github.com/cmput402w2016/Team-3--Kaleidoscope/wiki/Kiuwan-Analysis-&-Improvement-Plan)
+
+
+### Sprint 3     
+
+[User Stories](https://github.com/cmput402w2016/Team-3--Kaleidoscope/wiki/User-Stories)
+
+
+
+[Kiuwan Analysis & Improvement Plan](https://github.com/cmput402w2016/Team-3--Kaleidoscope/wiki/Kiuwan-Analysis-&-Improvement-Plan)
