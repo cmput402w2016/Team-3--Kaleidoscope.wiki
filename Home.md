@@ -28,8 +28,9 @@ The updated codebase is at https://github.com/cmput402w2016/Team-3--Kaleidoscope
 
 [Release Planning](https://github.com/cmput402w2016/Team-3--Kaleidoscope/wiki/Release-Planning)
 
-[Kiuwan Analysis & Improvement Plan](https://github.com/cmput402w2016/Team-3--Kaleidoscope/wiki/Kiuwan-Analysis-&-Improvement-Plan)
+[Kiuwan Analysis](https://github.com/cmput402w2016/Team-3--Kaleidoscope/blob/master/Part%202%20-%20Kiuwan%20Analysis.pdf)
 
+[Action Plan](https://github.com/cmput402w2016/Team-3--Kaleidoscope/blob/master/Part%202%20-%20Action%20Plan%20Report.pdf)
 
 ### Sprint 3     
 
@@ -41,4 +42,4 @@ The updated codebase is at https://github.com/cmput402w2016/Team-3--Kaleidoscope
 
 [User Interface MockUps](https://github.com/cmput402w2016/Team-3--Kaleidoscope/wiki/User-Interface-MockUps)
 
-[Kiuwan Analysis & Improvement Plan](https://github.com/cmput402w2016/Team-3--Kaleidoscope/wiki/Kiuwan-Analysis-&-Improvement-Plan)
+[Kiuwan Analysis](https://github.com/cmput402w2016/Team-3--Kaleidoscope/blob/master/Part%203%20-%20Kiuwan%20Analysis.pdf)
