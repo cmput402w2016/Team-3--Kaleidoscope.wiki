@@ -19,3 +19,4 @@ App running:
 <img src="https://raw.githubusercontent.com/cmput402w2016/Team-3--Kaleidoscope/master/ui_images/streaming1.png" height="500px"/>
 <img src="https://raw.githubusercontent.com/cmput402w2016/Team-3--Kaleidoscope/master/ui_images/streaming2.png" height="500px"/>
 <img src="https://raw.githubusercontent.com/cmput402w2016/Team-3--Kaleidoscope/master/ui_images/streaming3.png" height="500px"/>
+<img src="https://raw.githubusercontent.com/cmput402w2016/Team-3--Kaleidoscope/master/ui_images/Screenshot_2016-04-05-14-40-19.png" height="500px" />
