@@ -3,7 +3,7 @@
 1. As a User, I want to be able to stream a video to certain people.
 2. As a User, I should receive a notification if an event is happening nearby (have a radius).
 3. As a User, I want to be able to define the radius of interest.
-4. As a User, I want to be able to report an incident.
+4. As a User, I want to be able to report a traffic incident.
 5. As a User, I want to join a streaming session in my area of interest.
 6. As an Developer, I want to store a streaming session from users in HDFS.
 
