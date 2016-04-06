@@ -3,7 +3,7 @@
 1. As a User, I want to be able to stream a video to certain people.
 2. As a User, I should receive a notification if an event is happening nearby (have a radius).
 3. As a User, I want to be able to define the radius of interest.
-4. As a User, I want to be able to touch the screen and input what the event is.
+4. As a User, I want to be able to report an incident.
 5. As a User, I want to join a streaming session in my area of interest.
 6. As an Developer, I want to store a streaming session from users in HDFS.
 
@@ -37,17 +37,17 @@
 
 * Actors: User
 * Goal: Add an event/description of the stream
-* Trigger: User touches the screen of the app after the User's stream has started
-* Precondition: User has started a stream and touched the screen of the app
-* Postcondition: Dialog box appears where the User can enter description for the stream
+* Trigger: User touches the Report Incident button after the User's stream has started
+* Precondition: User has started a stream and touched the Report Incident button in the app
+* Postcondition: Dialog box appears where the User can choose a severity level for the traffic incident
 
 ### Use Case 4b
 
 * Actors: User
 * Goal: Add an event/description without a stream
-* Trigger: User touches the screen of the app
-* Precondition: User touched the screen of the app to send an incident event
-* Postcondition: Dialog box appears where the User can enter description for the incident
+* Trigger: User touches the Report Incident button in the app
+* Precondition: User touched the Report Incident button of the app to send an incident event
+* Postcondition: Dialog box appears where the User can choose a severity level for the traffic incident
 
 ### Use Case 5
 
